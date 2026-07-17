@@ -6,7 +6,7 @@ on:
       action_ref:
         type: string
         required: false
-        default: v1
+        default: main
       milliseconds:
         type: string
         required: false
